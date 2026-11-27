@@ -1,0 +1,23 @@
+.font{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.body{
+    font-family: 'Poppins';
+}
+.section{
+    max-width: 1300px;
+    margin: auto;
+}
+.t{
+    border-bottom: 2px solid #dadada;
+
+}
+.bolo{
+    font-size: 25px;
+    display: flex;
+    gap: 50px;
+    margin-left: 100px;
+}
