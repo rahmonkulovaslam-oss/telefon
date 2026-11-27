@@ -2,14 +2,18 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    max-width: 1300px;
+    margin: auto;
 
 }
 .body{
     font-family: 'Poppins';
 }
 .section{
-    max-width: 1300px;
-    margin: auto;
+    /* max-width: 1300px;
+    margin: auto; */
+    background-color: #F9F9F9;
+    
 }
 .t{
     border-bottom: 2px solid #dadada;
@@ -20,4 +24,21 @@
     display: flex;
     gap: 50px;
     margin-left: 100px;
+}
+.sector2{
+     /* max-width: 1300px;
+    margin: auto; */
+    padding-top: 100px; 
+    background-color: #F9F9F9;
+    margin-top: -15px;
+}
+.sut{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1300px;
+    margin: auto;
+}
+.fut{
+margin-top: 00px;
 }
