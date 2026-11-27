@@ -28,6 +28,10 @@
 .ff{
     display: block;
  }
+ .dis{
+    display: flex;
+    flex-direction: column-reverse;
+ }
  }
 }
 .bolo{
@@ -54,12 +58,17 @@
 .fut{
 margin-top: 00px;
 }
+.potr{
+    margin-left: -110px;
+}
 .dis{
     display: flex;
-    gap: 70px;
+    gap: 150px;
     margin-top: 100px;
     align-items: center;
     height: 800px;
+    max-width: 1300px;
+    margin: auto;
 }
 .serto{
     background-color: #dadada;
@@ -85,4 +94,62 @@ margin-top: 00px;
 .direct{
     display: flex;
     gap: 20px;
+    padding-top: 50px;
+}
+.cherto{
+    max-width: 1300px;
+    margin: auto;
+    padding: 50px;
+}
+.dd{
+    width: 40%;
+    height: 250px;
+    border: 1px solid rgb(194, 193, 193);
+    padding: 40px;
+    font-size: 25px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 3px gray;
+}
+.du{
+    display: flex;
+    gap: 50px;
+    margin-top: 80px;
+}
+.tw{
+    margin-top: 50px;
+    margin-left: 600px;
+}
+.cv{
+    background-color: #F9F9F9;
+    width: 100%;
+    height: 700px;
+
+}
+.entr{
+    display: flex;
+   gap: 400px;
+    align-items: center;
+    max-width: 1300px;
+    margin: auto;
+    padding-top: 200px;
+    margin-top: 50px;
+}
+.gf{
+    width: 30%;
+    
+}
+.cabud{
+    width: 100%;
+    height: 350px;
+    background-color: #69B99D;
+   
+}
+.fora{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1300px;
+    margin: auto;
+    padding: 50px 50px;
+    padding-top: 100px;
 }
